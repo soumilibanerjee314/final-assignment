@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HOSSHI RAMEN | Japanese Food, Ramen & Sushi in Kalyani</title>
+<meta name="description" content="Explore HOSSHI RAMEN in Kalyani, West Bengal. Discover ramen, udon, sushi, bento, rice bowls, desserts and more.">
+<meta property="og:title" content="HOSSHI RAMEN | A Little Bowl of Japan">
+<meta property="og:description" content="Ramen, udon, sushi, bento, rice bowls and desserts in Kalyani, West Bengal.">
+<meta property="og:type" content="restaurant">
+<meta property="og:image" content="assets/images/miso-ramen.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Caveat:wght@600&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"HOSSHI RAMEN","servesCuisine":["Japanese","Ramen","Asian"],"address":{"@type":"PostalAddress","streetAddress":"B-14/256, B 14, Block B","addressLocality":"Kalyani","addressRegion":"West Bengal","postalCode":"741235","addressCountry":"IN"},"sameAs":["https://www.instagram.com/hosshiramen05/","https://www.facebook.com/p/Hosshi-Ramen-61584731128133/"]}</script>
+</head>
+<body class="locked">
+
+<template id="bowlTpl">
+<svg viewBox="0 0 520 440" role="img" aria-label="Hand-drawn bowl of ramen with toppings floating above it">
+ <defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter></defs>
+ <g filter="url(#rough)" stroke="#1b1b1b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <g class="chop"><path d="M505 8L345 205" stroke-width="10"/><path d="M470 0L322 170" stroke-width="10"/><path d="M505 8L492 24M470 0L458 14" stroke="#D9352B" stroke-width="10"/></g>
+  <g class="fly f1"><ellipse cx="392" cy="70" rx="38" ry="28" fill="#fff"/><circle cx="392" cy="70" r="14" fill="#F2B33D"/></g>
+  <g class="fly f2"><circle cx="118" cy="82" r="28" fill="#fff"/><path d="M118 82m-16 0a16 16 0 1 1 16 16 8 8 0 0 1 0-16 4 4 0 0 0-4 6" fill="none" stroke="#E86A8A"/></g>
+  <g class="fly f3"><path d="M430 130c-30-30 10-70 36-44-10 6-8 20-2 30 6 8-10 20-34 14z" fill="#F4A261"/></g>
+  <g class="fly f4"><path d="M214 56c24-30 52-8 40 20-24 6-40-2-40-20z" fill="#3F8F5B"/><path d="M220 62c10-6 20-10 30-12" fill="none"/></g>
+  <g class="noodles" fill="none" stroke="#F4C94A" stroke-width="7"><path d="M120 215c-20-40 30-60 10-110"/><path d="M160 212c10-50-20-70 10-120"/><path d="M215 208c-12-46 18-66-4-112"/><path d="M270 206c14-46-14-70 8-116"/><path d="M325 210c-8-46 20-62 4-108"/><path d="M380 214c10-40-14-64 12-100"/><path d="M150 214c40-34 70 28 110 0s70 24 110 0"/></g>
+  <g class="top"><g transform="rotate(-18 330 150)"><ellipse cx="330" cy="150" rx="52" ry="30" fill="#F07A62"/><path d="M292 146q38-14 76 0M296 160q34-10 66 0" fill="none" stroke="#fff" stroke-width="3"/></g>
+   <ellipse cx="190" cy="165" rx="36" ry="26" fill="#fff"/><circle cx="190" cy="165" r="13" fill="#F2B33D"/>
+   <circle cx="262" cy="140" r="26" fill="#fff"/><path d="M262 140m-13 0a13 13 0 1 1 13 13 7 7 0 0 1 0-13" fill="none" stroke="#E86A8A"/></g>
+  <path d="M60 210H460C460 340 380 410 260 410S60 340 60 210Z" fill="#2c2e3f"/>
+  <path d="M74 262H446C438 292 428 308 414 324H106C92 308 82 292 74 262Z" fill="#D9352B"/>
+  <ellipse cx="260" cy="210" rx="200" ry="30" fill="#E9553F"/><ellipse cx="260" cy="210" rx="170" ry="20" fill="none" stroke="#1b1b1b" stroke-width="2"/>
+  <path d="M190 408h140v22H190z" fill="#2c2e3f"/>
+ </g>
+</svg>
+</template>
+
+<!-- ===== INTRO ===== -->
+<section id="intro" class="intro" aria-label="Welcome">
+ <div class="frame">
+  <div class="intro-top"><span class="intro-brand">HOSSHI</span><button id="skipIntro" class="skip">Skip intro</button></div>
+  <div class="intro-main">
+   <div class="intro-copy">
+    <p class="rt" aria-hidden="true">RAMEN <span>TIME!</span></p>
+    <p class="intro-hint">Tap the bowl to enter.</p>
+    <svg class="pointer" viewBox="0 0 160 70" aria-hidden="true"><path d="M6 12C60 -4 120 20 148 52m0 0-26-4m26 4-4-26" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="minis"><div class="mini"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="30" cy="30" r="22" fill="#D9352B" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="30" cy="30" r="9" fill="#F4C94A" stroke="#1b1b1b" stroke-width="2"/></svg><span>ramen</span></div><div class="mini"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="30" cy="30" r="22" fill="#F4C94A" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="30" cy="30" r="9" fill="#F4C94A" stroke="#1b1b1b" stroke-width="2"/></svg><span>udon</span></div><div class="mini"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="30" cy="30" r="22" fill="#fff" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="30" cy="30" r="9" fill="#F4C94A" stroke="#1b1b1b" stroke-width="2"/></svg><span>sushi</span></div><div class="mini"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="30" cy="30" r="22" fill="#3F8F5B" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="30" cy="30" r="9" fill="#F4C94A" stroke="#1b1b1b" stroke-width="2"/></svg><span>bento</span></div></div>
+   </div>
+   <div class="bowl-wrap"><button id="bowlBtn" class="bowl-btn" aria-label="Tap the bowl to enter the HOSSHI RAMEN website"><span data-bowl></span></button></div>
+  </div>
+  <svg class="torn" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30l30 8 40-14 50 12 45-16 60 14 40-10 70 12 50-14 60 10 50-12 70 14 60-10 50 12 70-14 60 12 50-10 60 12 50-12 40 10V90H0Z" fill="#2b2630"/></svg>
+  <p class="torn-txt">HOSSHI RAMEN · Kalyani, West Bengal</p>
+ </div>
+</section>
+
+<header class="top">
+ <a href="#home" class="logo"><img class="logo-img" src="assets/images/hosshi-logo.jpg" alt="HOSSHI RAMEN logo"><span>HOSSHI<small>RAMEN</small></span></a>
+ <button id="burger" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ <nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#book">Book</a><a href="#faq">FAQ</a><a href="#find">Find us</a></nav>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+ <div class="hero-txt">
+  <p class="hand">A Little Bowl of Japan.</p>
+  <h1>SLURP YOUR WAY TO <em>HAPPINESS.</em></h1>
+  <p class="lead">From comforting ramen bowls to delicious Japanese-inspired favourites, discover your next favourite bite at HOSSHI.</p>
+  <p class="cta"><a class="btn" href="#menu">Explore Our Menu</a><a class="btn ghost" href="#find">Find Us</a></p>
+ </div>
+ <div class="hero-art">
+  <figure class="hp hp1"><img src="assets/images/miso-ramen.jpg" alt="Miso Ramen at HOSSHI RAMEN"><figcaption>Miso Ramen</figcaption></figure>
+  <figure class="hp hp2"><img src="assets/images/shio-photo.jpg" alt="Shio Ramen at HOSSHI RAMEN"><figcaption>Shio Ramen</figcaption></figure>
+  <figure class="hp hp3"><img src="assets/images/tantanmen-photo.jpg" alt="Tantanmen Ramen at HOSSHI RAMEN"><figcaption>Tantanmen Ramen</figcaption></figure>
+ </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about reveal">
+ <div class="about-img"><img src="assets/images/outdoor-lanterns.jpg" alt="HOSSHI RAMEN entrance with red paper lanterns and a noren curtain" loading="lazy"><span class="hand tag">Kalyani, West Bengal</span></div>
+ <div>
+  <h2>MORE THAN JUST A <em>BOWL.</em></h2>
+  <p>HOSSHI RAMEN is a Japanese-inspired food destination in Kalyani. The menu is built around ramen and also brings udon, sushi, rice bowls, bento meals, starters, salads, desserts and beverages to the table.</p>
+  <p>Red paper lanterns, dragon-pattern bowls and wooden counters set the scene: a warm, playful place to slurp, savour and repeat.</p>
+  <p class="cta"><a class="btn" href="#gallery">See the Photos</a></p>
+ </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section id="menu" class="menu reveal">
+ <div id="tabs" class="tabs" role="tablist" aria-label="Menu categories"></div>
+ <div class="wavemenu">
+  <svg class="wave" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H47C55 9 40 17 47 27C55 38 40 46 47 56C54 66 41 75 48 85C52 92 49 96 50 100H0Z"/></svg>
+  <div id="dishes" class="dishes"></div>
+ </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="gallery reveal">
+ <h2>FRESH FROM THE <em>KITCHEN</em></h2>
+ <div id="gal" class="masonry"></div>
+ <p class="note light">Photos were shared by visitors on Google Maps and are credited in the viewer.</p>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section id="reviews" class="reviews reveal">
+ <h2>GOOD FOOD. GOOD MOOD. <em>GOOD REVIEWS.</em></h2>
+ <div class="rev-card"><div class="stars" aria-hidden="true">★★★★★</div>
+  <p class="hand big">Have you visited HOSSHI? Share your experience with us.</p>
+  <a class="btn" href="https://maps.app.goo.gl/9HoNQa3oBmbQ4s2k9?g_st=ac" target="_blank" rel="noopener">Read Reviews on Google</a></div>
+</section>
+
+<!-- ===== BOOK A TABLE ===== -->
+<section id="book" class="book reveal">
+ <h2>BOOK YOUR <em>TABLE.</em></h2>
+ <p class="c">Choose a date, time and party size. This is a demonstration form: nothing is sent to the restaurant. Finish your request by messaging HOSSHI on Instagram.</p>
+ <form id="bookForm" class="book-form" novalidate>
+  <label>Name<input id="bName" required autocomplete="name"></label>
+  <label>Guests<select id="bGuests"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9+</option></select></label>
+  <label>Date<input id="bDate" type="date" required></label>
+  <label>Time<input id="bTime" type="time" required></label>
+  <label class="wide">Notes (optional)<input id="bNote" placeholder="Birthday, high chair, window seat…"></label>
+  <button class="btn wide" type="submit">Request a Table</button>
+  <p id="bErr" class="err wide" role="alert" hidden>Please fill in your name, date and time.</p>
+ </form>
+ <div id="bookDone" class="book-done" hidden>
+  <h3>Your request is ready</h3><p id="bSum"></p>
+  <p class="cta c"><button id="bCopy" class="btn ghost" type="button">Copy details</button><a class="btn" href="https://www.instagram.com/hosshiramen05/" target="_blank" rel="noopener">Message HOSSHI on Instagram</a></p>
+  <p class="note">Demo only: the restaurant has not received this request.</p>
+ </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="faq reveal">
+ <h2>GOT <em>QUESTIONS?</em></h2>
+ <div class="faq-list">
+  <details><summary>Where is HOSSHI RAMEN?</summary><p>B-14/256, B 14, Block B, Kalyani, West Bengal 741235, India. Use the Get Directions button in the Find us section to open Google Maps.</p></details>
+  <details><summary>What can I eat at HOSSHI?</summary><p>The menu covers starters, ramen, udon, rice bowls, bento, sushi, salads, desserts, beverages and add-ons. Browse every dish and price in the Menu section.</p></details>
+  <details><summary>What is the difference between Miso and Shio ramen?</summary><p>Miso ramen is a rich, savoury ramen built on a miso broth. Shio ramen is a traditional salt-based ramen with a clear, aromatic broth. Both are served with chicken chashu and ajitsuke tamago.</p></details>
+  <details><summary>What are the add-ons?</summary><p>Chilli garlic sauce, ajitama (marinated egg), nori and kimchi can be added to your meal. Their prices are in the Add-ons tab of the menu.</p></details>
+  <details><summary>Are there vegetarian-friendly dishes?</summary><p>The menu includes tofu and mushroom dishes such as Tofu Katsu Rice, Teriyaki Tofu Bento, Teriyaki Shiitake Mushrooms and Shiitake Mushroom Maki Sushi. Please ask the restaurant about ingredients.</p></details>
+  <details><summary>Can I order or book a table on this website?</summary><p>No. This site is a student-built demonstration and has no ordering, payment or booking. Visit the restaurant, or message HOSSHI on Instagram or Facebook.</p></details>
+  <details><summary>Where can I read reviews or see more photos?</summary><p>Tap Read Reviews on Google in the Reviews section, or follow HOSSHI on Instagram and Facebook.</p></details>
+  <details><summary>What are the opening hours and phone number?</summary><p>They are not listed on this website. Please check the restaurant’s Google Maps listing or social pages for the latest details.</p></details>
+ </div>
+</section>
+
+<!-- ===== SOCIAL ===== -->
+<section id="social" class="social reveal">
+ <h2>FOLLOW THE HOSSHI <em>EXPERIENCE.</em></h2>
+ <div class="soc-grid">
+  <a class="soc" href="https://www.instagram.com/hosshiramen05/" target="_blank" rel="noopener"><img src="assets/images/karaage-full.jpg" alt="" loading="lazy">
+   <span><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Instagram <b>Follow @hosshiramen05</b></span></a>
+  <a class="soc" href="https://www.facebook.com/p/Hosshi-Ramen-61584731128133/" target="_blank" rel="noopener"><img src="assets/images/ramen-sushi.jpg" alt="" loading="lazy">
+   <span><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M14 8V6.500c0-.7.2-1 1.100-1H17V2h-2.600C11.500 2 10 3.700 10 6.300V8H7.500v3.500H10V22h4V11.500h2.700L17 8z"/></svg> Facebook <b>Follow HOSSHI Ramen</b></span></a>
+ </div>
+</section>
+
+<!-- ===== FIND ===== -->
+<section id="find" class="find reveal">
+ <h2>FIND YOUR WAY TO YOUR NEXT <em>FAVOURITE BOWL.</em></h2>
+ <div class="find-card">
+  <div class="pin" aria-hidden="true">📍</div>
+  <address><strong>HOSSHI RAMEN</strong><br>B-14/256, B 14, Block B,<br>Kalyani, West Bengal 741235, India.</address>
+  <p class="cta"><a class="btn" href="https://maps.app.goo.gl/9HoNQa3oBmbQ4s2k9?g_st=ac" target="_blank" rel="noopener">Get Directions</a>
+  <a class="btn ghost" href="https://www.instagram.com/hosshiramen05/" target="_blank" rel="noopener">Instagram</a>
+  <a class="btn ghost" href="https://www.facebook.com/p/Hosshi-Ramen-61584731128133/" target="_blank" rel="noopener">Facebook</a></p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <p class="logo">HOSSHI<small>RAMEN</small></p>
+ <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#gallery">Gallery</a>
+  <a href="https://www.instagram.com/hosshiramen05/" target="_blank" rel="noopener">Instagram</a>
+  <a href="https://www.facebook.com/p/Hosshi-Ramen-61584731128133/" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://maps.app.goo.gl/9HoNQa3oBmbQ4s2k9?g_st=ac" target="_blank" rel="noopener">Google Maps</a>
+  <button data-replay>Replay intro</button></nav>
+ <p class="fine">© <span id="year"></span> Student-developed demonstration website for a Web Development course. Not an official HOSSHI RAMEN website; not approved by the business unless stated otherwise.</p>
+</footer>
+
+<button id="loyalBtn" class="loyal-btn" aria-label="Open loyalty card" aria-expanded="false" aria-controls="loyal">★</button>
+<aside id="loyal" class="loyal" hidden aria-label="Loyalty card">
+ <button id="loyalX" class="loyal-x" aria-label="Close">×</button>
+ <h3>Loyalty card</h3>
+ <p>Collect 10 stamps. Your 10th visit earns a free bowl.</p>
+ <div id="stamps" class="stamps" aria-label="Stamps collected"></div>
+ <p class="cta"><button id="addStamp" class="btn sm" type="button">Add a stamp</button><button id="getCode" class="btn sm ghost" type="button">Get coupon code</button></p>
+ <p id="code" class="code" hidden></p>
+ <small>Concept for this demo project, not an official HOSSHI offer.</small>
+</aside>
+<dialog id="lb" class="lb" aria-label="Photo viewer">
+ <button id="lbClose" class="lbx" aria-label="Close">×</button>
+ <button id="lbPrev" class="lbn l" aria-label="Previous photo">‹</button>
+ <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+ <button id="lbNext" class="lbn r" aria-label="Next photo">›</button>
+</dialog>
+
+<script src="js/menu.js"></script><script src="js/script.js"></script>
+</body></html>

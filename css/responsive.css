@@ -1,0 +1,22 @@
+/* ===== Responsive: mobile-first overrides at tablet (<=900px) and phone (<=600px) ===== */
+@media (max-width:900px){
+ .hero,.about{grid-template-columns:1fr}.hero{min-height:auto;padding-bottom:5rem}.hero-art{margin-top:2rem}
+ .burger{display:block}#nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:3px solid var(--char);max-height:0;overflow:hidden;transition:max-height .35s}
+ #nav.open{max-height:340px}#nav a{padding:1rem 1.5rem}
+.soc-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){.masonry{columns:2 140px}.hero-photo{width:52%}.tabs{justify-content:flex-start}.lbn{position:absolute;bottom:1rem}.lbn.l{left:1rem}.lbn.r{right:1rem}}
+
+
+@media (max-width:900px){
+ .intro-main{grid-template-columns:1fr;grid-template-rows:auto 1fr;text-align:center;padding-bottom:80px;gap:0}
+ .rt{font-size:clamp(3rem,15vw,5rem)}.rt span{display:inline}.pointer,.minis{display:none}.intro-hint{margin:.3rem 0 0}
+ .bowl-btn svg{max-height:48vh}.hero-art{min-height:380px}.book-form{grid-template-columns:1fr}
+}
+/* menu on phones keeps the laptop look: red / cream wave, two columns, smaller plates */
+@media (max-width:760px){
+ .wavemenu{padding:2rem .8rem}.dishes{column-gap:10%;row-gap:2rem}
+ .dish,.dish.r{flex-direction:column;text-align:center;gap:.6rem}.dish.r .prices{justify-content:center}.prices{justify-content:center}
+ .pic{width:104px;border-width:4px}.dish h3{font-size:.85rem}.dish p{font-size:.72rem}.prices li{font-size:.72rem;padding:.05rem .5rem}.prices b{font-size:.9rem}
+ .cat{font-size:2rem}.hp2,.hp3{width:30%}.hp figcaption{font-size:1.2rem}
+}
